@@ -1,0 +1,9 @@
+{
+  "SchemaVersion": 1,
+  "Active": true,
+  "Id": "ChristmasCalendar2026",
+  "Version": "1.0.0",
+  "StartDate": "2026-12-01",
+  "EndDate": "2026-12-31",
+  "PackageUrl": ""
+}
